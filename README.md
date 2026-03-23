@@ -48,7 +48,7 @@ python --version
 ### 2. Скачать проект
 
 ```bash
-git clone <ссылка на репозиторий>
+git clone https://github.com/6Mor6/AVITO_tz.git
 cd AVITO_tz
 ```
 
